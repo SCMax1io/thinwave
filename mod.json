@@ -1,0 +1,36 @@
+{
+  "geode": "6.0.0",
+  "gd": { "win": "2.2091" },
+  "id": "codex.thin-wave",
+  "name": "Thin Wave",
+  "version": "1.3.0",
+  "developer": "Claude",
+  "description": "Customize the Wave trail thickness, remove its pulse, and hide its short icon streak.",
+  "settings": {
+    "trail-thickness": {
+      "name": "Wave trail thickness",
+      "description": "Scale the Wave trail thickness from 0.1× to 10×. The default is 0.65×.",
+      "type": "float",
+      "default": 0.65,
+      "min": 0.1,
+      "max": 10.0,
+      "control": {
+        "slider": true,
+        "slider-step": 0.1,
+        "input": true
+      }
+    },
+    "trail-pulse": {
+      "name": "Wave trail pulse",
+      "description": "Toggle the game's original audio-reactive Wave trail pulse.",
+      "type": "bool",
+      "default": false
+    },
+    "hide-icon-streak": {
+      "name": "Hide icon streak",
+      "description": "Hide the short streak that follows the icon while in Wave mode.",
+      "type": "bool",
+      "default": true
+    }
+  }
+}
